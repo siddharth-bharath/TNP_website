@@ -1,0 +1,1045 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GenWise TNP365 | Year-Round Talent Nurturing Program</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            overflow-x: hidden;
+        }
+
+        /* Header */
+        .header {
+            background: white;
+            padding: 15px 0;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .header-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0 20px;
+        }
+
+        .logo {
+            font-size: 1.8rem;
+            font-weight: 700;
+            color: #3399ff;
+        }
+
+        .free-trial-btn {
+            background: #ff8d39;
+            color: white;
+            padding: 12px 25px;
+            border: none;
+            border-radius: 25px;
+            font-weight: 600;
+            cursor: pointer;
+            text-decoration: none;
+            transition: all 0.3s ease;
+        }
+
+        .free-trial-btn:hover {
+            background: #e67e2a;
+            transform: translateY(-1px);
+        }
+
+        /* Trust Badge */
+        .trust-badge {
+            background: #f8f9fa;
+            padding: 15px 0;
+            text-align: center;
+            border-bottom: 1px solid #e9ecef;
+        }
+
+        .trust-text {
+            color: #666;
+            font-size: 0.9rem;
+        }
+
+        .trust-schools {
+            font-weight: 600;
+            color: #3399ff;
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(135deg, #3399ff 0%, #2980b9 100%);
+            color: white;
+            padding: 80px 20px;
+            text-align: center;
+            position: relative;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><defs><pattern id="grid" width="10" height="10" patternUnits="userSpaceOnUse"><path d="M 10 0 L 0 0 0 10" fill="none" stroke="rgba(255,255,255,0.1)" stroke-width="0.5"/></pattern></defs><rect width="100" height="100" fill="url(%23grid)"/></svg>');
+            opacity: 0.3;
+        }
+
+        .hero-content {
+            max-width: 800px;
+            margin: 0 auto;
+            position: relative;
+            z-index: 1;
+        }
+
+        .hero h1 {
+            font-size: 3.5rem;
+            margin-bottom: 20px;
+            font-weight: 700;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+
+        .hero-subtitle {
+            font-size: 1.4rem;
+            margin-bottom: 15px;
+            opacity: 0.9;
+        }
+
+        .hero-tagline {
+            font-size: 1.1rem;
+            margin-bottom: 40px;
+            font-style: italic;
+            opacity: 0.8;
+        }
+
+        .cta-buttons {
+            display: flex;
+            gap: 20px;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .cta-button {
+            background: #ff8d39;
+            color: white;
+            padding: 15px 40px;
+            border: none;
+            border-radius: 50px;
+            font-size: 1.1rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            text-decoration: none;
+            display: inline-block;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+        }
+
+        .cta-button:hover {
+            background: #e67e2a;
+            transform: translateY(-2px);
+            box-shadow: 0 12px 25px rgba(0,0,0,0.3);
+        }
+
+        .cta-secondary {
+            background: transparent;
+            border: 2px solid white;
+        }
+
+        .cta-secondary:hover {
+            background: white;
+            color: #3399ff;
+        }
+
+        /* Container */
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Section Styling */
+        .section {
+            padding: 80px 0;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 2.5rem;
+            margin-bottom: 60px;
+            color: #333;
+        }
+
+        /* Four Pillars */
+        .pillars {
+            background: #f8f9fa;
+        }
+
+        .pillars-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 40px;
+            margin-top: 40px;
+        }
+
+        .pillar-card {
+            background: white;
+            padding: 40px;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            transition: transform 0.3s ease;
+        }
+
+        .pillar-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .pillar-card h3 {
+            font-size: 1.5rem;
+            margin-bottom: 15px;
+            color: #3399ff;
+        }
+
+        .pillar-skills {
+            margin-top: 20px;
+        }
+
+        .skill-tag {
+            display: inline-block;
+            background: #3399ff;
+            color: white;
+            padding: 5px 12px;
+            border-radius: 15px;
+            font-size: 0.8rem;
+            margin: 5px 5px 0 0;
+        }
+
+        /* About Mentors */
+        .mentors {
+            background: white;
+        }
+
+        .mentors-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 40px;
+            margin-top: 40px;
+        }
+
+        .mentor-card {
+            text-align: center;
+            background: #f8f9fa;
+            padding: 40px 30px;
+            border-radius: 15px;
+        }
+
+        .mentor-photo {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, #3399ff 0%, #2980b9 100%);
+            margin: 0 auto 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2rem;
+            color: white;
+            font-weight: 700;
+        }
+
+        .mentor-name {
+            font-size: 1.3rem;
+            font-weight: 600;
+            margin-bottom: 10px;
+            color: #333;
+        }
+
+        .mentor-credentials {
+            color: #3399ff;
+            font-weight: 500;
+            margin-bottom: 15px;
+        }
+
+        .mentor-experience {
+            font-size: 0.9rem;
+            color: #666;
+            line-height: 1.6;
+        }
+
+        /* Sample Classes */
+        .sample-classes {
+            background: #f8f9fa;
+        }
+
+        .classes-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 30px;
+            margin-top: 40px;
+        }
+
+        .class-card {
+            background: linear-gradient(135deg, #ff8d39 0%, #e67e2a 100%);
+            color: white;
+            padding: 30px;
+            border-radius: 15px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .class-card::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            right: -50%;
+            width: 100px;
+            height: 100px;
+            background: rgba(255,255,255,0.1);
+            border-radius: 50%;
+        }
+
+        .class-card h4 {
+            font-size: 1.4rem;
+            margin-bottom: 15px;
+        }
+
+        .class-card p {
+            opacity: 0.9;
+            line-height: 1.7;
+        }
+
+        /* Why GenWise */
+        .why-genwise {
+            background: white;
+        }
+
+        .comparison-table {
+            background: #f8f9fa;
+            border-radius: 15px;
+            padding: 40px;
+            margin-top: 40px;
+        }
+
+        .comparison-row {
+            display: grid;
+            grid-template-columns: 2fr 1fr 1fr;
+            gap: 20px;
+            padding: 20px 0;
+            border-bottom: 1px solid #e9ecef;
+        }
+
+        .comparison-row:last-child {
+            border-bottom: none;
+        }
+
+        .comparison-feature {
+            font-weight: 600;
+        }
+
+        .genwise-check {
+            color: #28a745;
+            font-weight: 600;
+        }
+
+        .others-x {
+            color: #dc3545;
+            font-weight: 600;
+        }
+
+        /* Assessment Process */
+        .assessment {
+            background: #f8f9fa;
+        }
+
+        .assessment-steps {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+            margin-top: 40px;
+        }
+
+        .step-card {
+            background: white;
+            padding: 30px;
+            border-radius: 15px;
+            text-align: center;
+            position: relative;
+        }
+
+        .step-number {
+            background: #3399ff;
+            color: white;
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 700;
+            font-size: 1.2rem;
+            margin: 0 auto 20px;
+        }
+
+        .step-title {
+            font-size: 1.2rem;
+            font-weight: 600;
+            margin-bottom: 15px;
+            color: #333;
+        }
+
+        /* Pricing */
+        .pricing {
+            background: linear-gradient(135deg, #3399ff 0%, #2980b9 100%);
+            color: white;
+        }
+
+        .pricing-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+            margin-top: 40px;
+        }
+
+        .pricing-card {
+            background: rgba(255,255,255,0.1);
+            backdrop-filter: blur(10px);
+            padding: 40px 30px;
+            border-radius: 15px;
+            text-align: center;
+            border: 1px solid rgba(255,255,255,0.2);
+            position: relative;
+        }
+
+        .pricing-card.popular {
+            border: 2px solid #ff8d39;
+            transform: scale(1.05);
+        }
+
+        .popular-badge {
+            background: #ff8d39;
+            color: white;
+            padding: 8px 20px;
+            border-radius: 20px;
+            font-size: 0.8rem;
+            font-weight: 600;
+            position: absolute;
+            top: -10px;
+            left: 50%;
+            transform: translateX(-50%);
+        }
+
+        .pricing-card h4 {
+            font-size: 1.2rem;
+            margin-bottom: 20px;
+            opacity: 0.9;
+        }
+
+        .price {
+            font-size: 2rem;
+            font-weight: 700;
+            margin-bottom: 10px;
+        }
+
+        .price-note {
+            font-size: 0.9rem;
+            opacity: 0.8;
+            margin-bottom: 20px;
+        }
+
+        .value-prop {
+            font-size: 0.9rem;
+            opacity: 0.9;
+            font-style: italic;
+        }
+
+        /* FAQ */
+        .faq {
+            background: #f8f9fa;
+        }
+
+        .faq-item {
+            background: white;
+            margin-bottom: 15px;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        .faq-question {
+            padding: 25px 30px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: background 0.3s ease;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .faq-question:hover {
+            background: #f8f9fa;
+        }
+
+        .faq-answer {
+            padding: 0 30px 25px;
+            color: #666;
+            line-height: 1.7;
+            display: none;
+        }
+
+        .faq-toggle {
+            font-size: 1.2rem;
+            transition: transform 0.3s ease;
+            color: #3399ff;
+        }
+
+        .faq-item.active .faq-toggle {
+            transform: rotate(45deg);
+        }
+
+        .faq-item.active .faq-answer {
+            display: block;
+        }
+
+        /* Testimonials */
+        .testimonials {
+            background: white;
+        }
+
+        .testimonial-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 30px;
+            margin-top: 40px;
+        }
+
+        .testimonial {
+            background: #f8f9fa;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+        }
+
+        .testimonial blockquote {
+            font-style: italic;
+            margin-bottom: 20px;
+            font-size: 1.1rem;
+            line-height: 1.7;
+        }
+
+        .testimonial-author {
+            font-weight: 600;
+            color: #3399ff;
+        }
+
+        /* Contact */
+        .contact {
+            background: #333;
+            color: white;
+            text-align: center;
+        }
+
+        .contact-info {
+            font-size: 1.2rem;
+            margin-bottom: 30px;
+        }
+
+        .contact-email {
+            color: #3399ff;
+            text-decoration: none;
+            font-weight: 600;
+        }
+
+        .contact-email:hover {
+            color: #ff8d39;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .header-content {
+                flex-direction: column;
+                gap: 15px;
+            }
+            
+            .hero h1 {
+                font-size: 2.5rem;
+            }
+            
+            .hero-subtitle {
+                font-size: 1.2rem;
+            }
+            
+            .section-title {
+                font-size: 2rem;
+            }
+            
+            .section {
+                padding: 60px 0;
+            }
+            
+            .cta-buttons {
+                flex-direction: column;
+                align-items: center;
+            }
+            
+            .comparison-row {
+                grid-template-columns: 1fr;
+                text-align: center;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="header-content">
+            <div class="logo">GenWise TNP365</div>
+            <a href="#assessment" class="free-trial-btn">Book Free Assessment</a>
+        </div>
+    </header>
+
+    <!-- Trust Badge -->
+    <div class="trust-badge">
+        <div class="trust-text">
+            Trusted by <span class="trust-schools">300+ teachers from Shiv Nadar Schools, GEMS Modern Academy, Inventure Academy & other leading institutions</span>
+        </div>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>GenWise TNP365</h1>
+            <div class="hero-subtitle">Year-Round Talent Nurturing Program for Gifted Learners</div>
+            <div class="hero-tagline">Some students aren't just ahead - they're wired to explore, connect, and question more deeply.</div>
+            <div class="cta-buttons">
+                <a href="#assessment" class="cta-button">Start Free Assessment</a>
+                <a href="#sample-class" class="cta-button cta-secondary">Watch Sample Class</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Four Pillars -->
+    <section class="section pillars">
+        <div class="container">
+            <h2 class="section-title">Four Pillars of Gifted Education</h2>
+            <div class="pillars-grid">
+                <div class="pillar-card">
+                    <h3>🎯 Advanced Problem-Solving Skills</h3>
+                    <p>Develop analytical thinking through complex, open-ended challenges that require creative approaches and transfer across disciplines.</p>
+                    <div class="pillar-skills">
+                        <span class="skill-tag">Critical Analysis</span>
+                        <span class="skill-tag">Pattern Recognition</span>
+                        <span class="skill-tag">Systems Thinking</span>
+                    </div>
+                </div>
+                <div class="pillar-card">
+                    <h3>🧠 Deep Conceptual Understanding</h3>
+                    <p>Building robust understanding of fundamental principles rather than surface-level coverage or memorization, enabling creative application in novel contexts.</p>
+                    <div class="pillar-skills">
+                        <span class="skill-tag">Conceptual Mastery</span>
+                        <span class="skill-tag">Transfer Skills</span>
+                        <span class="skill-tag">Creative Application</span>
+                    </div>
+                </div>
+                <div class="pillar-card">
+                    <h3>🔬 Research & Inquiry Skills</h3>
+                    <p>Learning to think like practicing scientists and scholars - formulating questions, designing investigations, and communicating findings.</p>
+                    <div class="pillar-skills">
+                        <span class="skill-tag">Scientific Method</span>
+                        <span class="skill-tag">Data Analysis</span>
+                        <span class="skill-tag">Academic Writing</span>
+                    </div>
+                </div>
+                <div class="pillar-card">
+                    <h3>🚀 Intellectual Community & Challenge</h3>
+                    <p>Providing the peer community and academic rigor that gifted students need to thrive and reach their potential.</p>
+                    <div class="pillar-skills">
+                        <span class="skill-tag">Peer Learning</span>
+                        <span class="skill-tag">Mentorship</span>
+                        <span class="skill-tag">Advanced Content</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Mentors -->
+    <section class="section mentors">
+        <div class="container">
+            <h2 class="section-title">World-Class Mentors</h2>
+            <div class="mentors-grid">
+                <div class="mentor-card">
+                    <div class="mentor-photo">DS</div>
+                    <div class="mentor-name">Dr. Sukanya Sinha</div>
+                    <div class="mentor-credentials">PhD Theoretical Physics, University of Maryland • Science Writer</div>
+                    <div class="mentor-experience">Visiting scientist at Indian Statistical Institute since 2004. Teaches Astrophysics and Quantum Mechanics. Award-winning science writer (Rabindra Smriti Puraskar 2010). Founder-director of Curiouscity Science Education.</div>
+                </div>
+                <div class="mentor-card">
+                    <div class="mentor-photo">RC</div>
+                    <div class="mentor-name">Rupin Chheda</div>
+                    <div class="mentor-credentials">Engineering Background • Tinkerer & Innovation Expert</div>
+                    <div class="mentor-experience">20 years in IT development and consulting. Former Assistant VP at WhiteHatJr. Currently leads STREAM practice at Kanakia Educational Institutions. Expert in 0-to-1 startup scaling and hands-on making.</div>
+                </div>
+                <div class="mentor-card">
+                    <div class="mentor-photo">UC</div>
+                    <div class="mentor-name">Dr. Utpal Chattopadhyay</div>
+                    <div class="mentor-credentials">PhD Physics, SUNY Stony Brook • IIT Kharagpur Gold Medalist</div>
+                    <div class="mentor-experience">Senior mentor at GenWise. Teaches Advanced Physics at Indian Statistical Institute. Former Bell Labs and Motorola Director. Co-founder of Curiouscity Science Education with 15+ years in gifted education.</div>
+                </div>
+                <div class="mentor-card">
+                    <div class="mentor-photo">AK</div>
+                    <div class="mentor-name">Dr. Anusha Krishnan</div>
+                    <div class="mentor-credentials">PhD Ecology & Molecular Biology, IISc • Science Communication Expert</div>
+                    <div class="mentor-experience">Popular science writer with 100+ published stories. Trained 500+ students in science communication across top institutions like Ashoka University, NCBS, and IISER. Master storyteller who makes complex science accessible.</div>
+                </div>
+                <div class="mentor-card">
+                    <div class="mentor-photo">KS</div>
+                    <div class="mentor-name">Kanchana Suryakumar</div>
+                    <div class="mentor-credentials">Engineering & Education degrees • Mathematics Specialist</div>
+                    <div class="mentor-experience">10+ years teaching high school mathematics. Former software industry veteran (programmer and product manager). Focuses on teacher professional development and making mathematics meaningful for all learners.</div>
+                </div>
+                <div class="mentor-card">
+                    <div class="mentor-photo">SS</div>
+                    <div class="mentor-name">Sharoon Sunny</div>
+                    <div class="mentor-credentials">Educator & Writer • Azim Premji University Faculty</div>
+                    <div class="mentor-experience">Practicing writer and educator at Azim Premji University. Mentors future educators with focus on voice development, creative writing, and meaningful storytelling. Creates transformative writing experiences for students.</div>
+                </div>
+                <div class="mentor-card">
+                    <div class="mentor-photo">SB</div>
+                    <div class="mentor-name">Dr. Siddharth Bharath</div>
+                    <div class="mentor-credentials">PhD Ecology, Univ of Minnesota • Gifted Education Specialist</div>
+                    <div class="mentor-experience">Silver Medallist at the International Biology Olympiad and Gold Medallist from IISER Pune. Specialises in hands-on and interdisciplinary teaching. Beloved mentor on Gifted World community.</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sample Classes -->
+    <section class="section sample-classes" id="sample-class">
+        <div class="container">
+            <h2 class="section-title">Sample Learning Experiences</h2>
+            <div class="classes-grid">
+                <div class="class-card">
+                    <h4>Astrophysics: Stars, Galaxies & Cosmic Mysteries</h4>
+                    <p>Journey beyond Earth to explore stellar evolution, galactic structures, and cosmological principles. Students investigate how stars are born and die, examine different galaxy types, and grapple with fundamental questions about our universe using real astronomical data.</p>
+                </div>
+                <div class="class-card">
+                    <h4>Advanced Storytelling & Narrative Craft</h4>
+                    <p>Master the art of compelling storytelling through character development, plot structure, and emotional resonance. Students craft narratives across multiple formats—written, visual, and oral—learning techniques that professional authors use to captivate audiences.</p>
+                </div>
+                <div class="class-card">
+                    <h4>Pattern Recognition & Mathematical Modeling</h4>
+                    <p>Discover the algebraic patterns hidden in games, puzzles, and real-world systems. Students use technology tools to decode numerical relationships, model complex scenarios, and transform everyday observations into powerful mathematical insights.</p>
+                </div>
+                <div class="class-card">
+                    <h4>AI Tools & Future Technology Navigation</h4>
+                    <p>Explore the capabilities and implications of artificial intelligence through hands-on experimentation. Students learn to leverage AI for creative projects, coding challenges, and analytical work while developing critical thinking about technology's societal impact.</p>
+                </div>
+                <div class="class-card">
+                    <h4>Scientific Inquiry & Experimental Design</h4>
+                    <p>Develop authentic research skills through hypothesis-driven investigations using accessible materials. Students learn to design controlled experiments, analyze data patterns, and communicate scientific findings with the rigor of professional researchers.</p>
+                </div>
+                <div class="class-card">
+                    <h4>Independent Research & Innovation Projects</h4>
+                    <p>Pursue self-directed research in areas of personal passion, from space science to social phenomena. With expert mentorship, students develop university-level research methodologies and contribute original thinking to their chosen fields of inquiry.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why GenWise -->
+    <section class="section why-genwise">
+        <div class="container">
+            <h2 class="section-title">GenWise TNP vs. Other Options</h2>
+            <div class="comparison-table">
+                <div class="comparison-row">
+                    <div class="comparison-feature">Expert mentors with advanced degrees</div>
+                    <div class="genwise-check">✓ PhD/Masters from top universities</div>
+                    <div class="others-x">✗ Often undergraduate tutors</div>
+                </div>
+                <div class="comparison-row">
+                    <div class="comparison-feature">Research-based curriculum design</div>
+                    <div class="genwise-check">✓ Best practices from decades of gifted education research</div>
+                    <div class="others-x">✗ Standard curriculum + extra problems</div>
+                </div>
+                <div class="comparison-row">
+                    <div class="comparison-feature">Peer learning with intellectual equals</div>
+                    <div class="genwise-check">✓ Carefully selected gifted cohorts</div>
+                    <div class="others-x">✗ Mixed ability or individual tutoring</div>
+                </div>
+                <div class="comparison-row">
+                    <div class="comparison-feature">University-level thinking skills</div>
+                    <div class="genwise-check">✓ Critical analysis, research methods</div>
+                    <div class="others-x">✗ Focus on test performance</div>
+                </div>
+                <div class="comparison-row">
+                    <div class="comparison-feature">Interdisciplinary project work</div>
+                    <div class="genwise-check">✓ Real-world complex problems</div>
+                    <div class="others-x">✗ Subject silos</div>
+                </div>
+                <div class="comparison-row">
+                    <div class="comparison-feature">Long-term mentorship relationship</div>
+                    <div class="genwise-check">✓ Year-round program continuity</div>
+                    <div class="others-x">✗ Short courses or frequent changes</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Assessment Process -->
+    <section class="section assessment" id="assessment">
+        <div class="container">
+            <h2 class="section-title">How We Identify Gifted Learners</h2>
+            <div class="assessment-steps">
+                <div class="step-card">
+                    <div class="step-number">1</div>
+                    <div class="step-title">Free Initial Assessment</div>
+                    <p>90-minute online evaluation covering reasoning ability, subject knowledge, and learning preferences. No commitment required.</p>
+                </div>
+                <div class="step-card">
+                    <div class="step-number">2</div>
+                    <div class="step-title">Portfolio Review</div>
+                    <p>We examine academic records, creative work, and evidence of advanced thinking across multiple domains.</p>
+                </div>
+                <div class="step-card">
+                    <div class="step-number">3</div>
+                    <div class="step-title">Parent & Student Interview</div>
+                    <p>Discussion about learning goals, challenges, and expectations to ensure program fit and family commitment.</p>
+                </div>
+                <div class="step-card">
+                    <div class="step-number">4</div>
+                    <div class="step-title">Trial Week Experience</div>
+                    <p>Attend sample classes to experience our teaching style and interact with potential peer group before final enrollment.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing -->
+    <section class="section pricing">
+        <div class="container">
+            <h2 class="section-title">Investment in Excellence</h2>
+            <div class="pricing-grid">
+                <div class="pricing-card">
+                    <h4>1-2 Subjects</h4>
+                    <div class="price">₹30,000</div>
+                    <div class="price-note">+ GST per subject/year</div>
+                    <div class="value-prop">Perfect for focused mastery in core strengths</div>
+                </div>
+                <div class="pricing-card popular">
+                    <div class="popular-badge">Most Popular</div>
+                    <h4>3 Subjects</h4>
+                    <div class="price">₹84,000</div>
+                    <div class="price-note">Total (₹28,000 per subject)</div>
+                    <div class="value-prop">Balanced interdisciplinary learning experience</div>
+                </div>
+                <div class="pricing-card">
+                    <h4>4 Subjects</h4>
+                    <div class="price">₹1,00,000</div>
+                    <div class="price-note">Total (₹25,000 per subject)</div>
+                    <div class="value-prop">Comprehensive STEM + humanities preparation</div>
+                </div>
+                <div class="pricing-card">
+                    <h4>5 Subjects</h4>
+                    <div class="price">₹1,15,000</div>
+                    <div class="price-note">Total (₹23,000 per subject)</div>
+                    <div class="value-prop">Complete gifted education experience</div>
+                </div>
+            </div>
+            <div style="text-align: center; margin-top: 40px; opacity: 0.9;">
+                <p><strong>What's included:</strong> Weekly 90-min sessions • Personal mentorship • Project guidance • Assessment & feedback • Summer program priority</p>
+                <p>Special discounted pricing for school groups (10+ students) • Quarterly payment plans available • Program starts September 19, 2025</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section faq">
+        <div class="container">
+            <h2 class="section-title">Frequently Asked Questions</h2>
+            <div class="faq-item">
+                <div class="faq-question" onclick="toggleFAQ(this)">
+                    <span>How do I know if my child is ready for this level of challenge?</span>
+                    <span class="faq-toggle">+</span>
+                </div>
+                <div class="faq-answer">
+                    Our free assessment evaluates readiness across multiple dimensions: academic ability, intellectual curiosity, persistence, and social-emotional maturity. We look for students who consistently demonstrate advanced reasoning, ask probing questions, and show genuine excitement about learning beyond their grade level.
+                </div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-question" onclick="toggleFAQ(this)">
+                    <span>What if my child can't attend live sessions due to scheduling conflicts?</span>
+                    <span class="faq-toggle">+</span>
+                </div>
+                <div class="faq-answer">
+                    All sessions are recorded and available for 48 hours. We also offer multiple time slots for each subject and makeup sessions for students who miss classes due to illness or emergencies. Our mentors provide individual catch-up sessions when needed.
+                </div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-question" onclick="toggleFAQ(this)">
+                    <span>How many students are in each class?</span>
+                    <span class="faq-toggle">+</span>
+                </div>
+                <div class="faq-answer">
+                    We maintain small cohorts of 8-12 students per class to ensure personalized attention while enabling rich peer discussions. This size allows for collaborative projects while giving each student significant individual interaction with mentors.
+                </div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-question" onclick="toggleFAQ(this)">
+                    <span>What technology requirements do we need?</span>
+                    <span class="faq-toggle">+</span>
+                </div>
+                <div class="faq-answer">
+                    Students need a computer/tablet with reliable internet, webcam, and microphone. We use interactive platforms that work on most devices. Specific software for advanced projects (like molecular modeling tools) is provided free through our educational partnerships.
+                </div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-question" onclick="toggleFAQ(this)">
+                    <span>How does this program align with school curriculum and exams?</span>
+                    <span class="faq-toggle">+</span>
+                </div>
+                <div class="faq-answer">
+                    While we go far beyond standard curricula, our approach strengthens foundational understanding that supports excellent performance in all exam systems (CBSE, ICSE, IB, Cambridge). Many students report improved grades and deeper engagement with their school subjects. We offer optional exam preparation tracks for IGCSE/NIOS when students are ready.
+                </div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-question" onclick="toggleFAQ(this)">
+                    <span>What support do you provide for university applications and career guidance?</span>
+                    <span class="faq-toggle">+</span>
+                </div>
+                <div class="faq-answer">
+                    Our mentors provide ongoing guidance on course selection, research opportunities, and university preparation. We help students build impressive portfolios through our projects and connect them with internship opportunities. Many of our alumni have gained early admission to prestigious universities worldwide.
+                </div>
+            </div>
+            <div class="faq-item">
+                <div class="faq-question" onclick="toggleFAQ(this)">
+                    <span>What if my child wants to discontinue the program?</span>
+                    <span class="faq-toggle">+</span>
+                </div>
+                <div class="faq-answer">
+                    We offer a 30-day satisfaction guarantee. If the program isn't the right fit after the first month, we provide a full refund for the remaining quarters. We also allow subject changes within the first two months based on student interests and aptitude.
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="section testimonials">
+        <div class="container">
+            <h2 class="section-title">Student & Parent Success Stories</h2>
+            <div class="testimonial-grid">
+                <div class="testimonial">
+                    <blockquote>"I learned more in five GenWise sessions than half a year at school. Learning is one thing, but understanding deeply is another. Here, I truly grasped Archimedes' principle, Newton's laws, buoyancy, and density. The mentors don't just teach formulas - they help you see the beauty in how the universe works."</blockquote>
+                    <div class="testimonial-author">— Tushita, Grade 8, Vasudev C Wadhwa Arya Vidya Mandir School</div>
+                </div>
+                <div class="testimonial">
+                    <blockquote>"This course has really sparked my interest in learning statistics and analyzing data. Now I don't just believe whatever anyone says and understand the facts instead. I've started my own research project on social media patterns in my school. This was a very interesting course that changed how I think."</blockquote>
+                    <div class="testimonial-author">— Madhuvanti, Grade 6, HDFC School</div>
+                </div>
+                <div class="testimonial">
+                    <blockquote>"The main thing I took away from the course is that asking questions is the most important thing... I would look forward to the homework assignments which were fun because they involved practical work... It was probably one of the most helpful 5 months of my life. I'm now pursuing independent research in astrophysics."</blockquote>
+                    <div class="testimonial-author">— Kairav, Grade 8, Singapore</div>
+                </div>
+                <div class="testimonial">
+                    <blockquote>"My son Rishi has attended numerous programs both curricular and co-curricular, and he has rated this computational thinking program as one of the best till date! We found him unusually participative, engaged, and thoroughly enjoying the classes. The quality and engagement level was exceptional."</blockquote>
+                    <div class="testimonial-author">— Divya, Parent from PSBB School Chennai</div>
+                </div>
+                <div class="testimonial">
+                    <blockquote>"I was initially confused whether my son could handle the expectations with school running parallel, but I saw his genuine interest develop because of the faculty and how classes were conducted. Unlike other online sessions with limited engagement, GenWise kept us quite engaged and interested. It's much more broader and intense thinking than just a regular class."</blockquote>
+                    <div class="testimonial-author">— Vishal, Parent from GEMS Modern Academy, Dubai</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section contact" id="contact">
+        <div class="container">
+            <h2 class="section-title">Ready to Unlock Your Child's Potential?</h2>
+            <div class="contact-info">
+                <p>Join GenWise TNP365, where gifted potential thrives.</p>
+                <p>Program starts September 19, 2025 • Limited seats available</p>
+            </div>
+            <div style="margin: 30px 0;">
+                <a href="#assessment" class="cta-button" style="margin-right: 20px;">Book Free Assessment</a>
+                <a href="mailto:siddharth@genwise.in" class="cta-button cta-secondary">Email Questions</a>
+            </div>
+            <p>Contact: <a href="mailto:siddharth@genwise.in" class="contact-email">siddharth@genwise.in</a> | +91-876-270-3967</p>
+        </div>
+    </section>
+
+    <script>
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+
+        // FAQ Toggle Function
+        function toggleFAQ(element) {
+            const faqItem = element.parentElement;
+            const isActive = faqItem.classList.contains('active');
+            
+            // Close all other FAQ items
+            document.querySelectorAll('.faq-item').forEach(item => {
+                item.classList.remove('active');
+            });
+            
+            // Toggle current item
+            if (!isActive) {
+                faqItem.classList.add('active');
+            }
+        }
+
+        // Add scroll effects
+        window.addEventListener('scroll', () => {
+            const scrolled = window.pageYOffset;
+            const hero = document.querySelector('.hero');
+            if (hero) {
+                hero.style.transform = `translateY(${scrolled * 0.5}px)`;
+            }
+        });
+
+        // Intersection Observer for animations
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                }
+            });
+        }, observerOptions);
+
+        // Observe cards for animation
+        document.addEventListener('DOMContentLoaded', () => {
+            const cards = document.querySelectorAll('.pillar-card, .mentor-card, .class-card, .testimonial, .step-card');
+            cards.forEach(card => {
+                card.style.opacity = '0';
+                card.style.transform = 'translateY(20px)';
+                card.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
+                observer.observe(card);
+            });
+        });
+    </script>
+</body>
+</html>
